@@ -6,7 +6,7 @@ A planner for Mac: tasks, projects, calendar, habits, weight, sleep and notes in
 
 **[Download the latest version](https://github.com/ttaippu/lumora-downloads/releases/latest/download/Lumora.dmg)** for macOS 15 or later, on Apple silicon and Intel.
 
-![Lumora](img/today.webp)
+![The Today page in Lumora](img/app/evergreen/today.webp)
 
 ## Install
 
