@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumora, a planner for Mac</title>
+<meta name="description" content="Tasks, projects, calendar, habits, weight, sleep and notes in one Mac app, with widgets for your desktop. Free, no account.">
+<meta name="theme-color" content="#02574d">
+<meta property="og:title" content="Lumora, a planner for Mac">
+<meta property="og:description" content="Tasks, projects, calendar, habits, weight, sleep and notes in one Mac app, with widgets for your desktop.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <a class="brand" href="#top" id="top"><img src="img/mark.png" alt="" width="34" height="34">Lumora</a>
+    <a href="#inside">What it does</a>
+    <a href="#install">Install</a>
+    <a href="#new">What’s new</a>
+  </nav>
+  <img class="ribbon" src="img/mark.png" alt="">
+  <div class="pitch">
+    <h1>Your days, projects and habits in one Mac app</h1>
+    <p>Lumora keeps tasks, projects, calendar, habits, weight, sleep and notes together, and puts the ones you choose on your desktop.</p>
+    <a class="get" href="https://github.com/ttaippu/lumora-downloads/releases/latest/download/Lumora.dmg">Download for Mac</a>
+    <small><span id="version">Free.</span> For macOS 15 or later, on Apple silicon and Intel.</small>
+  </div>
+  <figure class="window"><i></i><img src="img/today.webp" width="1860" height="1170" alt="The Today page: a week strip, tasks for today with their projects, three events, habits to tick and last night’s sleep"></figure>
+</header>
+
+<main>
+  <section class="row" id="inside">
+    <div>
+      <h2>Tasks belong to projects</h2>
+      <p>Give a task a project, a priority and a day. Every project shows how far along it is, its next step and its deadline.</p>
+      <p>Ideas wait in their own group until you start on them, and you can hide the group.</p>
+    </div>
+    <figure class="window"><i></i><img src="img/projects.webp" width="1860" height="1170" loading="lazy" alt="The Projects page with projects in progress, ideas and a finished project"></figure>
+  </section>
+
+  <section class="row flip">
+    <div>
+      <h2>The month, with your tasks in it</h2>
+      <p>Events and due tasks share one calendar. Drag a task to another day to move it, or switch to the week to see the hours.</p>
+    </div>
+    <figure class="window"><i></i><img src="img/calendar.webp" width="1860" height="1170" loading="lazy" alt="A month calendar with events and tasks"></figure>
+  </section>
+
+  <section class="row tall">
+    <div>
+      <h2>Habits, weight and sleep as graphs</h2>
+      <p>Tick habits each day and watch the line for the month. Enter your weight below it, with a goal if you want one.</p>
+      <p>Sleep has its own page, and the wheel of life shows which parts of your life need attention.</p>
+    </div>
+    <figure class="window"><i></i><img src="img/habits.webp" width="1860" height="1650" loading="lazy" alt="The Habits page with a habit graph and a weight graph below it"></figure>
+  </section>
+
+  <section class="desk">
+    <div>
+      <h2>Widgets that sit with the Mac’s own</h2>
+      <p>Nine kinds, in the sizes your Mac uses. Drag one anywhere and it snaps into the same grid. Tick tasks and habits without opening the app.</p>
+      <p>They are Liquid Glass on macOS 26 and later.</p>
+    </div>
+    <div class="tiles" role="img" aria-label="Lumora widgets: today, projects, habits, weight, calendar, tasks and sleep">
+      <img class="wide" src="img/w-today.webp" alt=""><img src="img/w-projects.webp" alt=""><img src="img/w-habits.webp" alt="">
+      <img src="img/w-calendar.webp" alt=""><img class="wide" src="img/w-weight.webp" alt=""><img src="img/w-sleep.webp" alt="">
+    </div>
+  </section>
+
+  <section class="mine">
+    <h2>Your planner stays on your Mac</h2>
+    <p>There is no account and nothing is uploaded. Everything is in one file on your Mac, with a backup for each of the last 60 days you used it. Lumora goes online only to ask GitHub whether there is a newer version, and you can turn that off.</p>
+  </section>
+
+  <section class="install" id="install">
+    <h2>Install it in three steps</h2>
+    <p>macOS asks you to confirm the first launch, because Lumora is not registered in Apple’s paid developer program. You do this once.</p>
+    <ol>
+      <li>
+        <div class="pic drag"><img src="img/icon.png" alt=""><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M2 12h50M42 3l10 9-10 9"/></svg><b class="folder">Applications</b></div>
+        <h3>Drag it to Applications</h3>
+        <p>Open the downloaded Lumora.dmg and drag Lumora onto the Applications folder.</p>
+      </li>
+      <li>
+        <div class="pic"><div class="alert"><strong>“Lumora” Not Opened</strong><span>Done</span></div></div>
+        <h3>Open it and press Done</h3>
+        <p>Your Mac says it could not check Lumora. Press Done, not Move to Trash.</p>
+      </li>
+      <li>
+        <div class="pic"><div class="setting">“Lumora” was blocked to protect your Mac.<span>Open Anyway</span></div></div>
+        <h3>Press Open Anyway</h3>
+        <p>Go to System Settings, then Privacy &amp; Security, and scroll down to Security. Press Open Anyway and confirm.</p>
+      </li>
+    </ol>
+    <a class="get" href="https://github.com/ttaippu/lumora-downloads/releases/latest/download/Lumora.dmg">Download for Mac</a>
+  </section>
+
+  <section class="news" id="new">
+    <div>
+      <h2>What’s new</h2>
+      <p>Lumora checks for a new version once a day and installs it with one click. Your tasks and notes stay as they are.</p>
+      <p><a href="https://github.com/ttaippu/lumora-downloads/releases">All versions and checksums</a></p>
+    </div>
+    <div id="releases"><p>The list of versions is on <a href="https://github.com/ttaippu/lumora-downloads/releases">GitHub</a>.</p></div>
+  </section>
+</main>
+
+<footer>
+  <a class="brand" href="#top"><img src="img/mark.png" alt="" width="28" height="28">Lumora</a>
+  <a href="https://github.com/ttaippu/lumora-downloads/issues">Report a problem</a>
+  <a href="https://github.com/ttaippu/lumora-downloads/releases">Older versions</a>
+</footer>
+
+<script src="versions.js"></script>
+</body>
+</html>
